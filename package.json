@@ -1,33 +1,39 @@
 {
-    "name": "@kiln-js/core",
-    "version": "0.4.3",
-    "type": "module",
-    "files": [
-        "dist"
-    ],
-    "exports": {
-        ".": {
-            "types": "./dist/index.d.ts",
-            "default": "./dist/index.js"
-        },
-        "./scan": {
-            "types": "./dist/scan.d.ts",
-            "default": "./dist/scan.js"
-        }
-    },
-    "peerDependencies": {
-        "react": ">=18"
-    },
-    "devDependencies": {
-        "@types/node": "^26.6.11",
-        "@types/react": "^18.3.0",
-        "react": "^18.3.1"
-    },
-    "repository": "github:kiln-js/core",
-    "homepage": "https://kiln-js.vercel.app",
-    "scripts": {
-        "build": "bun build ./src/index.ts ./src/scan.ts --outdir ./dist --target bun --external react --external react-dom \u0026\u0026 tsc -p tsconfig.json --emitDeclarationOnly",
-        "test": "bun test",
-        "typecheck": "tsc -p tsconfig.json --noEmit"
-    }
+    "name":  "@kiln-js/core",
+    "version":  "0.4.3",
+    "type":  "module",
+    "files":  [
+                  "dist"
+              ],
+    "exports":  {
+                    ".":  {
+                              "types":  "./dist/index.d.ts",
+                              "default":  "./dist/index.js"
+                          },
+                    "./scan":  {
+                                   "types":  "./dist/scan.d.ts",
+                                   "default":  "./dist/scan.js"
+                               }
+                },
+    "peerDependencies":  {
+                             "react":  "\u003e=18"
+                         },
+    "devDependencies":  {
+                            "@types/node":  "^26.6.11",
+                            "@types/react":  "^18.3.0",
+                            "react":  "^18.3.1"
+                        },
+    "scripts":  {
+                    "build":  "bun build ./src/index.ts ./src/scan.ts --outdir ./dist --target bun --external react --external react-dom \u0026\u0026 tsc -p tsconfig.json --emitDeclarationOnly",
+                    "test":  "bun test",
+                    "typecheck":  "tsc -p tsconfig.json --noEmit"
+                },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/kiln-js/core.git"
+                   },
+    "homepage":  "https://github.com/kiln-js/core#readme",
+    "bugs":  {
+                 "url":  "https://github.com/kiln-js/core/issues"
+             }
 }
